@@ -1,6 +1,5 @@
 import { useEffect, useRef } from 'react';
 import Typed from 'typed.js';
-import heroBg from '../assets/images/hero-bg.jpg';
 import { personalInfo } from '../data/personal';
 
 export default function Hero() {
@@ -24,7 +23,7 @@ export default function Hero() {
 
   return (
     <section id="hero" className="hero section light-background">
-      <img src={heroBg} alt="" className="hero-bg" />
+      <img src="/IMG20261111110341.jpg" alt="" className="hero-bg" />
 
       <div className="mr-container" data-aos="zoom-out">
         <div className="flex justify-center">
